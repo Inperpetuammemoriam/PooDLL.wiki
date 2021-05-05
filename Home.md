@@ -38,7 +38,9 @@ For users not able to build the installer on their own, the maintainer provides 
 ### Requirements
 
 - [Gpg4win](https://gpg4win.org/)
-- The maintainer's [public key](https://github.com/Inperpetuammemoriam.gpg) (Fingerprint: `B477 2304 E5EB FD84 706D E9E1 A788 85A0 7467 6C4D`) needs to be imported.
+- The maintainer's [public key](https://github.com/Inperpetuammemoriam.gpg) needs to be imported. Fingerprints: 
+  - `FDA2 F641 79BF CD9F BDA6 D199 6D72 0F8C B17B 5E27` (2021)
+  - `B477 2304 E5EB FD84 706D E9E1 A788 85A0 7467 6C4D` (2019-2020)
 
 ### Instructions
 
